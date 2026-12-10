@@ -1,6 +1,6 @@
 # Hi, I'm Sergio 👋
 
-Developer based in Portugal. I build things end to end: data pipelines, APIs, web and mobile front ends, and the cloud setup to run them.
+Product Manager based in Portugal. I build products end to end, hands-on: data pipelines, APIs, web front ends, and the cloud setup to run them.
 
 ## Headline project: [Quiverama](https://quiverama.com)
 
