@@ -9,9 +9,9 @@ A surf-gear metasearch, live at **[quiverama.com](https://quiverama.com)**. One 
 
 ## Stack
 
-**JavaScript / Node.js** · **Python** (FastAPI, SQLAlchemy, pandas) · **TypeScript / React Native** (Expo) · HTML/CSS
-**Cloud:** Google Cloud Run, Cloud Build, Cloud Scheduler · Cloudflare Workers and Workers AI · Docker · GitHub Actions
-**Practices:** automated tests, nightly data jobs, rate limiting and bot protection, structured analytics
+- **Languages:** JavaScript / Node.js, Python (FastAPI, SQLAlchemy, pandas), TypeScript / React Native (Expo), HTML/CSS
+- **Cloud:** Google Cloud Run, Cloud Build, Cloud Scheduler · Cloudflare Workers and Workers AI · Docker · GitHub Actions
+- **Practices:** automated tests, nightly data jobs, rate limiting and bot protection, structured analytics
 
 ## Find me
 
