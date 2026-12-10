@@ -4,7 +4,7 @@ Developer based in Portugal. I build things end to end: data pipelines, APIs, we
 
 ## Headline project: [Quiverama](https://quiverama.com)
 
-A surf-gear metasearch, live at **[quiverama.com](https://quiverama.com)**. One search across 400+ online surf shops in 24 countries, with an AI assistant that answers in plain language, UI in 8 languages, and quote requests to shapers and suppliers. Plain Node.js with no npm dependencies, on Cloud Run and Cloudflare.
+A surf-gear metasearch, live at **[quiverama.com](https://quiverama.com)**. One search across a catalogue of 460 online surf shops in 24 countries, with an AI assistant that answers in plain language, UI in 8 languages, and quote requests to shapers and suppliers. Plain Node.js with no npm dependencies, on Cloud Run and Cloudflare.
 → [What it does and how it works](https://github.com/sergioprossi/quiverama)
 
 ## Stack
